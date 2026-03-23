@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data (runtime-generated)
+daily_log.json
+seen_urls.db
+seen_filings.json
+
+# Credentials / cookies
+notebooklm_cookies.json
+notebooklm_notebooks.json
+
+# Logs
+logs/
+monitor.log
+
+# Output artifacts
+output/
+.env
+.claude/
+.superpowers/
